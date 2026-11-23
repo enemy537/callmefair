@@ -5,7 +5,7 @@ Auditing any classifier
 **predictions** of a model trained anywhere (scikit-learn, R, a vendor API...) together
 with the true outcome and the group columns, and it reports bias with the same metrics
 and fairness score as the rest of the library (:doc:`/user_guide/utility_guide`).
-A runnable walk-through is notebook ``06_audit_external_predictions``.
+A runnable walk-through is notebook `06_audit_external_predictions <https://github.com/enemy537/callmefair/blob/main/examples/notebooks/06_audit_external_predictions.ipynb>`__.
 
 Inputs
 ------

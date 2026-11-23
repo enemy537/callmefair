@@ -3,7 +3,7 @@ Trade-off Map Guide
 
 The trade-off map implements **Fairea** (Hort et al., ESEC/FSE 2021): it asks whether a
 bias-mitigation method is better than simply degrading the original model. The walk-through is
-``examples/notebooks/04_tradeoff_map.ipynb``; the code is ``callmefair.tradeoff`` and
+`04_tradeoff_map <https://github.com/enemy537/callmefair/blob/main/examples/notebooks/04_tradeoff_map.ipynb>`__; the code is ``callmefair.tradeoff`` and
 ``callmefair.viz.plot_tradeoff_map``.
 
 Method

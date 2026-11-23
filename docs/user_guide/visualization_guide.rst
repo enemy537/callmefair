@@ -102,7 +102,7 @@ Group rates and threshold sweep
 ``plot_group_rates`` (selection rate, TPR and FPR for privileged vs. unprivileged groups)
 and ``plot_threshold_sweep`` (balanced accuracy and one fairness metric against the
 decision threshold) need a fitted ``BMMetrics``, so they are not executed here. See
-``examples/notebooks/01_fairness_fundamentals.ipynb`` for a complete run.
+`01_fairness_fundamentals <https://github.com/enemy537/callmefair/blob/main/examples/notebooks/01_fairness_fundamentals.ipynb>`__ for a complete run.
 
 .. code-block:: python
 
